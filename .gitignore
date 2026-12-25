@@ -10,6 +10,9 @@ node_modules/
 dist/
 dist-ssr/
 
+# Firebase local cache
+.firebase/
+
 # Logs
 logs/
 *.log
